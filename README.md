@@ -22,8 +22,8 @@ Political strategists, NGOs, and media houses need to know where voters are and 
 ## 🛠️ How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/kenya-voter-projection.git
-   cd kenya-voter-projection
+   git clone https://github.com/aloismutharimi/2027-votes-projection.git
+   cd 2027-votes-projection
    ```
 2. Install dependencies:
     ```bash
