@@ -3,7 +3,7 @@
 An interactive, data-driven GIS dashboard built with Streamlit and Plotly. This tool visualizes historical voter registration data for Kenya's 290 constituencies and projects 2027 voter numbers based on the 5-year growth rate between 2017 and 2022.
 
 ## 🚀 Live Demo
-👉 **[Click here to view the Kenya Voter Projection Dashboard.](https://your-app-link-here.streamlit.app)** *(Replace with your actual deployment link)*
+👉 **[Click here to view the Kenya Voter Projection Dashboard.](https://2027-votes-projection.streamlit.app/)**
 
 ## 🎯 The Business Value
 Political strategists, NGOs, and media houses need to know where voters are and where they are moving. This tool provides:
